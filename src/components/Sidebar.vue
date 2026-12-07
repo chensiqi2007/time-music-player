@@ -381,7 +381,7 @@
         </div>
         <span class="inline-flex items-center gap-1 text-[9px] text-slate-400 font-mono">
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-          <span>0.1.4</span>
+          <span>1.0.0</span>
         </span>
       </RouterLink>
     </div>

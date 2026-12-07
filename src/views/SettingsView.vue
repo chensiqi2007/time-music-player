@@ -1025,7 +1025,7 @@
     <div class="p-6 rounded-3xl glass-card border border-white/10 flex items-center justify-between">
       <div class="space-y-1">
         <h3 class="text-xs font-bold text-white tracking-wide">{{ $t('settings.about_title') }}</h3>
-        <p class="text-[11px] text-slate-400">版本 0.1.0 • {{ $t('settings.about_desc') }}</p>
+        <p class="text-[11px] text-slate-400">版本 1.0.0 • {{ $t('settings.about_desc') }}</p>
       </div>
       <div class="px-3.5 py-1.5 rounded-full bg-white/10 text-white text-[11px] font-mono border border-white/10">
         Tauri 2 + Vue 3 + Rust

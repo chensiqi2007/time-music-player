@@ -3,7 +3,7 @@
   <h1>Time Music</h1>
   <p>基於 <strong>Tauri 2 + Vue 3 + TypeScript + Rust</strong> 打造的跨平台液態玻璃桌面音樂播放器</p>
   <p>
-    <img src="https://img.shields.io/badge/version-0.1.5-fa233b?style=flat-square" alt="Version 0.1.5" />
+    <img src="https://img.shields.io/badge/version-1.0.0-fa233b?style=flat-square" alt="Version 1.0.0" />
     <img src="https://img.shields.io/badge/Tauri-2.x-24c8db?style=flat-square" alt="Tauri 2" />
     <img src="https://img.shields.io/badge/Vue-3.5-42b883?style=flat-square" alt="Vue 3.5" />
     <img src="https://img.shields.io/badge/Rust-2024-dea584?style=flat-square" alt="Rust" />
